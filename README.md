@@ -80,6 +80,9 @@ Snootle checks GitHub for updates. Beyond that, your sessions stay on your Mac u
 - **Slack and phone alerts** send only the project name and what happened.
 - **Pet comments** send short excerpts of your session to Anthropic, with your own API key.
 
+## Pick the next pet
+[**Vote for the animal that should come next**](https://github.com/rohith1125/snootle/issues/1), or suggest your own.
+
 ## Feedback
 Found a bug or have an idea? [Open an issue](https://github.com/rohith1125/snootle/issues).
 

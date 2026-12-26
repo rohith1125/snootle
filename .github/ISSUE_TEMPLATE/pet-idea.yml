@@ -1,0 +1,10 @@
+name: Pet, hat or trick idea
+description: Tell us what your pet should do or wear
+labels: ["pet idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+    validations:
+      required: true
