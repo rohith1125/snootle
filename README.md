@@ -13,6 +13,8 @@ A tiny pixel pet that lives on your Mac. It naps while you're away, cheers you o
 and tells you the moment **Claude Code** needs you — you can even approve Claude's permission
 prompts right from the pet.
 
+<p><img src="assets/demo.gif" width="640" alt="Animated drawing: Claude Code asks to run a command, the corgi jumps up, a card appears, Allow once is clicked, and the corgi celebrates when the tests pass."></p>
+
 **[⬇ Download Snootle for Mac](https://github.com/rohith1125/snootle/releases/latest/download/Snootle.dmg)** ·
 [Website](https://rohith1125.github.io/snootle/) · [All releases](https://github.com/rohith1125/snootle/releases)
 
