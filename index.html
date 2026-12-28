@@ -8,7 +8,7 @@
 <link rel="icon" href="assets/corgi-0-happy.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Snootle: a tiny Mac pet that watches your AI coding agent">
-<meta property="og:description" content="Tells you when Claude Code, Codex or another agent needs you or is done. Free, native, no telemetry.">
+<meta property="og:description" content="Tells you when Claude Code, Codex or another agent needs you or is done. Free and native.">
 <meta property="og:url" content="https://rohith1125.github.io/snootle/">
 <meta property="og:image" content="https://rohith1125.github.io/snootle/assets/social.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -175,7 +175,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
       <a class="btn primary" href="https://github.com/rohith1125/snootle/releases/latest/download/Snootle.dmg">Download for Mac</a>
       <a class="btn" href="#pricing">See pricing</a>
     </div>
-    <p class="fine">Version 1.1 is out: typing reactions need no permission, long commands can be read in full on the card, you can answer from your phone with your own Telegram bot, and your pet follows 12 AI coding tools. <a href="https://github.com/rohith1125/snootle/releases/tag/v1.1.0">See what's new</a>.<br>Free beta with every pet unlocked. macOS 14 or later, Apple Silicon and Intel. Native, no Electron.</p>
+    <p class="fine">Version 1.2 is out: say hi, send an idea or report a problem right from the pet's menu. <a href="https://github.com/rohith1125/snootle/releases/tag/v1.2.0">See what's new</a>.<br>Free beta with every pet unlocked. macOS 14 or later, Apple Silicon and Intel. Native, no Electron.</p>
   </div>
 
   <div class="stage" aria-hidden="true">
@@ -247,7 +247,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
         <div><dt>Name it, feed it</dt><dd>Give each pet a name. Keep its bowl topped up and it munches happily; let it get hungry and it'll ask.</dd></div>
         <div><dt>Light on your Mac</dt><dd>Written in Swift with SpriteKit. Slows to 12 frames a second while it sleeps.</dd></div>
         <div><dt>Has opinions (if you want)</dt><dd>Turn on pet comments with your own Anthropic API key and your pet sometimes remarks on what you and Claude are up to. Off by default. When on, it sends Anthropic a short excerpt: parts of your last three messages, Claude's replies and recent tool output, plus your folder name and recent commit titles the first time.</dd></div>
-        <div><dt>Private</dt><dd>No telemetry and no Snootle account. It counts key presses but never sees which keys. Your sessions stay on your Mac unless you turn on pet comments or answering from your phone, which sends the whole request through Telegram. Slack and phone alerts carry only the project name and what happened.</dd></div>
+        <div><dt>Private</dt><dd>No Snootle account, and no telemetry unless you say yes when it asks to count you: then it sends a random number and its version once a day. It counts key presses but never sees which keys. Your sessions stay on your Mac unless you turn on pet comments or answering from your phone, which sends the whole request through Telegram. Slack and phone alerts carry only the project name and what happened.</dd></div>
       </dl>
     </div>
   </section>
@@ -255,7 +255,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
   <section>
     <div class="wrap">
       <h2>Is it safe to run?</h2>
-      <p class="intro">Snootle sees what your coding tools are doing, so it's fair to ask. It has no telemetry and no account, and it listens only on your own Mac. It never allows a request by itself: that always takes your click or tap. It checks GitHub for updates, and anything else that leaves your Mac is off until you turn it on. <a href="https://github.com/rohith1125/snootle#privacy">See exactly what each option sends</a>.</p>
+      <p class="intro">Snootle sees what your coding tools are doing, so it's fair to ask. It has no account, sends no telemetry unless you say yes to being counted, and it listens only on your own Mac. It never allows a request by itself: that always takes your click or tap. It checks GitHub for updates, and anything else that leaves your Mac is off until you turn it on. <a href="https://github.com/rohith1125/snootle#privacy">See exactly what each option sends</a>.</p>
       <p class="intro">The code isn't public, and Apple hasn't notarized the beta yet. That's why macOS asks you to click Open Anyway the first time.</p>
     </div>
   </section>
