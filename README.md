@@ -70,7 +70,7 @@ Put `snootle-run` in front of any other command to follow that too.
 Menus and settings are also in Chinese, Japanese, Korean and Spanish.
 
 ## Privacy
-No telemetry and no Snootle account. Snootle counts key presses but never sees which keys. (The optional "Speak when you press…" has
+No Snootle account, and no telemetry unless you say yes to being counted (below). Snootle counts key presses but never sees which keys. (The optional "Speak when you press…" has
 to recognize the key you pick, and is the only thing that needs the Accessibility permission.)
 Its only network listener is on your own Mac (`127.0.0.1:47823`), for the AI tools you connect.
 
@@ -79,6 +79,12 @@ Snootle checks GitHub for updates. Beyond that, your sessions stay on your Mac u
   but that check can miss some.
 - **Slack and phone alerts** send only the project name and what happened.
 - **Pet comments** send short excerpts of your session to Anthropic, with your own API key.
+- **Being counted:** Snootle asks once, from your second day. If you say yes, it sends a random number and its version once a day, so its maker
+  knows how many people use it. The service keeps that number, the version, and the first and last day it was seen. No name, no projects,
+  nothing about what you do. If you say no, nothing is sent. Switch it off later in Settings and your number is deleted.
+- **Say Hi…** sends your message, whether it's a hello, an idea or a problem, your email if you add one, and Snootle's version, only when you press Send.
+
+Both go to a small service on Cloudflare, which, like any website, sees your internet address when Snootle connects. Snootle's service doesn't store it.
 
 ## Pick the next pet
 [**Vote for the animal that should come next**](https://github.com/rohith1125/snootle/issues/1), or suggest your own.
